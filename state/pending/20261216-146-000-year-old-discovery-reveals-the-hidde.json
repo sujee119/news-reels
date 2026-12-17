@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261216-146-000-year-old-discovery-reveals-the-hidde/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 17-Dec-26 14:25:37 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A3oyd7xsqHE353xpFrkJYaT\"}}",
-  "last_attempt_at": "2026-12-17T22:25:36.194337+00:00",
-  "attempts": 9
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 17-Dec-26 14:45:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A8Cx-KeIv5Ch0X-m2cc3rbR\"}}",
+  "last_attempt_at": "2026-12-17T22:45:47.768444+00:00",
+  "attempts": 10
 }
