@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261217-celebrating-the-ieee-future-tech-explorers-c/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 17-Dec-26 23:23:54 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AnJu83zvjiPcB6CSzFfQdqL\"}}",
-  "last_attempt_at": "2026-12-18T07:23:52.163802+00:00",
-  "attempts": 10
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Friday, 18-Dec-26 01:28:45 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AbWpIJkM4pcjwaHQ18b4rGu\"}}",
+  "last_attempt_at": "2026-12-18T09:28:42.207665+00:00",
+  "attempts": 11
 }
