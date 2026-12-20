@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261218-mystery-radio-signal-from-nearby-star-could/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Sunday, 20-Dec-26 12:45:32 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A83-Rv3GS7tH1t06gK8zIA9\"}}",
-  "last_attempt_at": "2026-12-20T20:45:25.833217+00:00",
-  "attempts": 17
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Sunday, 20-Dec-26 15:58:39 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AWBagXVNuXBAyQ52e-Lb7n-\"}}",
+  "last_attempt_at": "2026-12-20T23:58:35.030317+00:00",
+  "attempts": 18
 }
