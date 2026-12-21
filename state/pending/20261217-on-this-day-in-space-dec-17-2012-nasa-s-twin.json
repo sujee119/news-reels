@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261217-on-this-day-in-space-dec-17-2012-nasa-s-twin/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Monday, 21-Dec-26 08:39:10 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AqVsg9n69BplVZ94tCEQqKD\"}}",
-  "last_attempt_at": "2026-12-21T16:39:03.759613+00:00",
-  "attempts": 29
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Monday, 21-Dec-26 12:12:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AZd8O9SpW8ZRElZDZfryVvh\"}}",
+  "last_attempt_at": "2026-12-21T20:12:20.128979+00:00",
+  "attempts": 30
 }
