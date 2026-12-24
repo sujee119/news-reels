@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261215-bizarre-fire-amoeba-thrives-at-temperatures/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 24-Dec-26 00:32:07 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Awj4Wvy2ZCA_kM3jMWNaY97\"}}",
-  "last_attempt_at": "2026-12-24T08:32:06.845453+00:00",
-  "attempts": 58
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Thursday, 24-Dec-26 06:30:32 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AHBeekJ3uZSSwspXYCk4UxW\"}}",
+  "last_attempt_at": "2026-12-24T14:30:31.717647+00:00",
+  "attempts": 59
 }
