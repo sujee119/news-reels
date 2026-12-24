@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261216-multimedia-nasa-finds-new-structures-at-sola/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 23-Dec-26 13:46:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AsqUCAkmsvI-wKw0PnqObfh\"}}",
-  "last_attempt_at": "2026-12-23T21:46:35.678545+00:00",
-  "attempts": 53
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 23-Dec-26 16:57:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AfQ83zW-fIs7TXw20-kyBe1\"}}",
+  "last_attempt_at": "2026-12-24T00:57:41.070699+00:00",
+  "attempts": 54
 }
