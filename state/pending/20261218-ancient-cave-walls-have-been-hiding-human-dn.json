@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261218-ancient-cave-walls-have-been-hiding-human-dn/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Friday, 25-Dec-26 19:10:09 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Awhm-R-1lyIOukOlxoFaN0b\"}}",
-  "last_attempt_at": "2026-12-26T03:10:05.374152+00:00",
-  "attempts": 53
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Friday, 25-Dec-26 20:28:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AKm-N2eAReO57HPrLtIFFZQ\"}}",
+  "last_attempt_at": "2026-12-26T04:28:11.863311+00:00",
+  "attempts": 54
 }
