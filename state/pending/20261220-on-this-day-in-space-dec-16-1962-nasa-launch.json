@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261220-on-this-day-in-space-dec-16-1962-nasa-launch/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Sunday, 27-Dec-26 06:34:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ABkE1jDMFquOr5-DryfBMM5\"}}",
-  "last_attempt_at": "2026-12-27T14:34:11.367949+00:00",
-  "attempts": 45
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Sunday, 27-Dec-26 08:08:11 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ADyFXI3Vw39YxD7FaDzYfXT\"}}",
+  "last_attempt_at": "2026-12-27T16:08:01.491518+00:00",
+  "attempts": 46
 }
