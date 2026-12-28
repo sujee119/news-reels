@@ -1,0 +1,18 @@
+{
+  "slug": "20261228-webb-telescope-brings-hidden-stars-to-light",
+  "title": "Webb Telescope Brings Hidden Stars to Light",
+  "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+  "story_uid": "bece170f3a83bf6a",
+  "caption": "NASA's James Webb Space Telescope captured cluster NGC 602 glowing inside the Small Magellanic Cloud. Infrared observations show how a massive impact between hydrogen clouds eight million years ago sparked repeated waves of stellar birth. The resulting infant stars are still lighting up the surrounding gas today.\n\nSource: Nasa - Webb Telescope Brings Hidden Stars to Light\n\nhttps://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/\n\nWritten in our own words. Credit for the research belongs to the study authors and their institution.\n\nImage credits in the linked source.\n\n#jameswebb #astronomy #ngc602 #spaceexploration #space #nasa #universe #cosmos #science #scicomm #didyouknow",
+  "duration": 51.25599,
+  "shots_found": "20/20",
+  "tts_engine": "gemini",
+  "cover_text": "WEBB REVEALS NGC 602",
+  "built_at": "2026-12-28T22:55:10.440117+00:00",
+  "status": "pending",
+  "tier": "safe",
+  "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261228-webb-telescope-brings-hidden-stars-to-light/reel.mp4",
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Monday, 28-Dec-26 15:05:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AJvIPlPFbJ4rHSPVC9NBIFX\"}}",
+  "last_attempt_at": "2026-12-28T23:05:23.896704+00:00",
+  "attempts": 1
+}
