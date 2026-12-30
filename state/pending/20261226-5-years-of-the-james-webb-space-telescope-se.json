@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261226-5-years-of-the-james-webb-space-telescope-se/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 09:21:19 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AVgKdMoM-TdZxpQnw_QzPlA\"}}",
-  "last_attempt_at": "2026-12-30T17:21:00.113489+00:00",
-  "attempts": 27
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 12:07:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AGQ6UCiIn-hQvs-3LnBixyq\"}}",
+  "last_attempt_at": "2026-12-30T20:07:12.159112+00:00",
+  "attempts": 28
 }

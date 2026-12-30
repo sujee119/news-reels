@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261225-on-this-day-in-space-dec-25-2004-cassini-spa/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 09:21:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"Az0r9rkhpUBbjYVKEhxu7oQ\"}}",
-  "last_attempt_at": "2026-12-30T17:21:00.113489+00:00",
-  "attempts": 31
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 12:07:36 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ACbyj12AMiahb_QVxqJ4c6M\"}}",
+  "last_attempt_at": "2026-12-30T20:07:12.159112+00:00",
+  "attempts": 32
 }
