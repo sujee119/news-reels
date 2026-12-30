@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261229-no-colonoscopy-needed-new-stool-test-detects/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 01:52:05 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AVqieZ87c7GcpnKx7ZZoSed\"}}",
-  "last_attempt_at": "2026-12-30T09:51:41.794782+00:00",
-  "attempts": 5
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 09:21:25 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AmcNIoACIG8Hsk4A-Q1w8Kr\"}}",
+  "last_attempt_at": "2026-12-30T17:21:00.113489+00:00",
+  "attempts": 6
 }
