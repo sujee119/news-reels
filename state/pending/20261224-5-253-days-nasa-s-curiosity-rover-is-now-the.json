@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261224-5-253-days-nasa-s-curiosity-rover-is-now-the/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 12:07:33 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AkhOr2egbQdiyw8Kbe0Zc8_\"}}",
-  "last_attempt_at": "2026-12-30T20:07:12.159112+00:00",
-  "attempts": 38
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 14:51:07 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"A7mzaxqZyVqxXq0Si77pwWN\"}}",
+  "last_attempt_at": "2026-12-30T22:50:42.938469+00:00",
+  "attempts": 39
 }
