@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261226-a-bizarre-contagious-cancer-is-spreading-fro/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Tuesday, 29-Dec-26 23:26:58 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AamBpyut08d7PYlYakAfrVs\"}}",
-  "last_attempt_at": "2026-12-30T07:26:44.411944+00:00",
-  "attempts": 23
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 01:52:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AHghAvCXeBo-lYU33jNMma-\"}}",
+  "last_attempt_at": "2026-12-30T09:51:41.794782+00:00",
+  "attempts": 24
 }
