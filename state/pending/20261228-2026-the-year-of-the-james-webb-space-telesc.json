@@ -12,7 +12,7 @@
   "status": "pending",
   "tier": "safe",
   "video_url": "https://github.com/sujee119/news-reels/releases/download/reel-20261228-2026-the-year-of-the-james-webb-space-telesc/reel.mp4",
-  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 19:12:05 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"ANIRe8BjlOsuTgNzXsZhqRq\"}}",
-  "last_attempt_at": "2026-12-31T03:11:37.936438+00:00",
-  "attempts": 16
+  "last_error": "Graph API 17841478155061096/media: {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 15-Dec-26 00:59:16 PST. The current time is Wednesday, 30-Dec-26 22:27:51 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AtlqAYPZQjhulzVdaVDfns8\"}}",
+  "last_attempt_at": "2026-12-31T06:27:25.601524+00:00",
+  "attempts": 17
 }
